@@ -164,4 +164,4 @@ Text-layer PDFs only. Tables are read as laid out, so check due dates that come 
 
 ---
 
-Built by [Hamza Jabbar](https://hamzajabbar.online) - [AutoConst](https://hamzajabbar.online).
+Built by [Hamza Jabbar](https://thehamzajabbar.com) - [AutoConst](https://thehamzajabbar.com).
